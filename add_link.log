@@ -1,0 +1,3 @@
+[info] Using platforms from CLI arg: ios, tvos
+[info] Added new link 'Tailscale' with platforms: ios, tvos
+APP_NAME=Tailscale
